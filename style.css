@@ -57,7 +57,7 @@ h1,h2,h4{
 }
 
 .gift-img{
-    background-image: url('./img/gift-cover.jpg');
+    background-image: url('gift-cover.jpg');
     /* linear-gradient渐变颜色 */
     /* background: linear-gradient(red , blue); */
     background-size: cover;
@@ -75,23 +75,23 @@ h1,h2,h4{
 
 /* :hover:仅当悬停时才适用 */
 #gift-img1:hover{
-    background-image: url('./img/happy.gif');
+    background-image: url('happy.gif');
 }
 
 #gift-img2:hover{
-    background-image: url('./img/hot.gif');
+    background-image: url('hot.gif');
 }
 
 #gift-img3:hover{
-    background-image: url('./img/genius.gif');
+    background-image: url('genius.gif');
 }
 
 #gift-img4:hover{
-    background-image: url('./img/badass.gif');
+    background-image: url('badass.gif');
 }
 
 #gift-img5:hover{
-    background-image: url('./img/cheers.gif');
+    background-image: url('cheers.gif');
 }
 
 .footer{
