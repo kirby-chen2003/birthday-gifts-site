@@ -1,0 +1,106 @@
+.main{
+    text-align: center;
+    font-family: "Happy Monkey", system-ui;
+    /* #a2d2ff */
+    background: linear-gradient(#a2d2ff , pink) ;
+    color: white;
+    display: flex;
+    /* flex-direction 列排列   可反转flexbox轴体*/
+    flex-direction: column;
+    /* 在 Flexbox 中，它控制子元素在交叉轴上的对齐。 */
+    align-items: center;
+    
+}
+
+/* 组选择器 */
+h1,h2,h4{
+    text-shadow: 0 0 1px black;
+}
+
+#bir-age{
+    background: #EFB0C9;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+#bir-day{
+    background: #EFB0C9;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+
+
+#kirby{
+    
+    width: 200px;
+    /* height: 200px; */
+    border: 6px solid #EFB0C9;
+    border-radius: 50%;
+    /* margin: 0px auto; */
+    
+}
+
+.gift-section{
+    margin-top: 50px;
+}
+
+
+.gift-title{
+    margin-bottom: 10px;
+}
+
+.gift-hint{
+    margin-top: 0;
+}
+
+.gift-img{
+    background-image: url('./img/gift-cover.jpg');
+    /* linear-gradient渐变颜色 */
+    /* background: linear-gradient(red , blue); */
+    background-size: cover;
+    height: 400px;
+    width: 400px;
+    border: white solid 6px;
+    border-radius: 5px;
+    margin: 0 auto;
+}
+
+/* id > class 优先级 */
+#gift-img5{
+    height: 200px;
+}
+
+/* :hover:仅当悬停时才适用 */
+#gift-img1:hover{
+    background-image: url('./img/happy.gif');
+}
+
+#gift-img2:hover{
+    background-image: url('./img/hot.gif');
+}
+
+#gift-img3:hover{
+    background-image: url('./img/genius.gif');
+}
+
+#gift-img4:hover{
+    background-image: url('./img/badass.gif');
+}
+
+#gift-img5:hover{
+    background-image: url('./img/cheers.gif');
+}
+
+.footer{
+    font-style: italic;
+    margin-top: 30px;
+    padding: 10px;
+    
+}
+#href{
+    color: white;
+    text-decoration: none;
+}
